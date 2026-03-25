@@ -99,12 +99,23 @@ minikube service minio -n demo
 | `kubectl logs <pod-name> -n <namespace>` | View logs from a pod |
 | `kubectl logs -f <pod-name> -n <namespace>` | Follow logs in real-time |
 
+
 **Examples:**
 
 - Apply your project’s Kustomize configuration in the root folder:
 
 ```bash
 kubectl apply -k .
+```
+
+### Setup Github Personal Access Token in kubernetes namespace:
+```
+kubectl create secret docker-registry ghcr-secret \
+  --docker-server=ghcr.io \
+  --docker-username=<your-github-username> \
+  --docker-password=<your-PAT> \
+  --docker-email=<your-email> \
+  -n <your-namespace>
 ```
 
 ---
