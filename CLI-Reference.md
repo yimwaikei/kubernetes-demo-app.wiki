@@ -9,6 +9,7 @@ Quick terminal commands for this project.
 2. [Docker](#2-docker)
 3. [Minikube](#3-#minikube)
 4. [Kubernetes](#4-kubernetes)
+5. [Helm](#5-helm)
 
 ---
 
@@ -105,3 +106,15 @@ minikube service minio -n demo
 ```bash
 kubectl apply -k .
 ```
+
+---
+
+## 5. Helm
+*(Generic commands for managing Kubernetes applications using Helm)*
+
+| Command | Description |
+|---------|-------------|
+| `helm create <chart-name>` | Scaffold a new Helm chart with default templates |
+| `helm install <release-name> <chart> -n <namespace>` | Install a Helm chart into the cluster as a release |
+| `helm upgrade <release-name> <chart> -n <namespace>` | Upgrade an existing release with new changes |
+| `helm uninstall <release-name> -n <namespace>` | Remove a deployed release from the cluster |
