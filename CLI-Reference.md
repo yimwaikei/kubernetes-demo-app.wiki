@@ -5,10 +5,10 @@ Quick terminal commands for this project.
 ---
 
 ## Table of Contents
-1. [Web Development](#web-development)
-2. [Docker](#docker)
-3. [Minikube](#minikube)
-4. [Kubernetes](#kubernetes)
+1. [Web Development](##web-development)
+2. [Docker](##docker)
+3. [Minikube](##minikube)
+4. [Kubernetes](##kubernetes)
 
 ---
 
